@@ -4,7 +4,7 @@
 - **Prosjekteier**: Miljødirektoratet
 - **Oppdragstaker**: Sállir Natur AS
 - **Leveringsdato**: 30.11.2026
-- **Nedlastingslenke:** [dataleveranser.miljodirektoratet.no/nedlasting/leveranse-id](https://dataleveranser.miljodirektoratet.no/nedlasting/<leveranse-id>) **[FYLLES INN]**
+- **Nedlastingslenke:** Ikke relevant. Leveransen er dette repoet, med indikatorverdier, kart og metadata i `outputs/deliverables/` for hver indikator. Rapporten er sendt til Miljødirektoratet på e-post.
 
 Åpne og reproduserbare beregninger av indikatorer for økologisk tilstand i
 våtmark, levert i dataformatet til ecosystemCondition-plattformen.
