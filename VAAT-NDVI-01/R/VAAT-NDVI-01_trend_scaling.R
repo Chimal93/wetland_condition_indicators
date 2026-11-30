@@ -340,7 +340,7 @@ national_map <- ggplot() +
         plot.caption = element_text(hjust = 0.5, size = 8))
 
 map_path <- file.path(img_dir, "VAAT-NDVI-01_trend_scaling_map.png")
-ggsave(map_path, national_map, width = 8, height = 9, dpi = 200)
+ggsave(map_path, national_map, width = 8, height = 9, dpi = 200, bg = "white")
 cat("\nMap saved to:", map_path, "\n")
 
 # ------------------------------------------------------------
