@@ -191,7 +191,7 @@ Reference levels vary by region and bioclimatic zone. 21 of the 25 strata have a
 ### 5.1 General uncertainties
 
 - **Heights below X~100~ are set to X~100~**, as in the original. This applies to `r pct(mean(abs(p$pop - p$ref) < 1e-9))` of the cells, which therefore score 1. The reported height `v` is the mean after this step.
-- **Wetland with trees.** AR5 separates only mire and forest. Naturally wooded wetland can count as overgrown mire, or fall in the forest reference.
+- **Wetland with trees.** AR5 classifies areas that meet the criteria for both forest and mire as mire, with tree species (Ahlstrøm et al., 2019), but the extract used here has no tree species. Wooded mire is therefore compared with open wetland and can count as overgrown. Forest on peat without mire character is classified as forest and can be part of the forest reference.
 - **Deviation from NINA's reference table.** 15 of 20 strata are within 0.5–2 times the published X~100~. The largest deviations are in Sørlandet (SB, MB) and Nord-Norge (NB), where 65–90% of the polygons were mapped in 2023–2025, after the published table was made.
 - **Small reference samples.** Some strata rest on few good-condition polygons (fewest: 11).
 - **Condition class.** "God" in NiN is an overall assessment and may reflect factors other than encroachment.
@@ -200,6 +200,8 @@ Reference levels vary by region and bioclimatic zone. 21 of the 25 strata have a
 `sd` is the bootstrap standard error (1000 draws) of the area-weighted mean, as in `ecTools::ea_spread`. It is inferential and covers the sample of cells only. It becomes very small with many cells, and does not include uncertainty in the reference heights, which NINA also notes as a weakness.
 
 ## 6. References
+
+Ahlstrøm, A. P., Bjørkelo, K., & Fadnes, K. (Eds.). (2019). *AR5 klassifikasjonssystem: Klassifisering av arealressurser* (NIBIO Bok 5(5)). Norsk institutt for bioøkonomi.
 
 Moen, A. (1998). *Nasjonalatlas for Norge: Vegetasjon*. Statens kartverk.
 

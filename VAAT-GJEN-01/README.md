@@ -65,6 +65,9 @@ høydemodeller direkte.
 
 **Referanser**
 
+- Ahlstrøm, A. P., Bjørkelo, K., & Fadnes, K. (Red.). (2019). *AR5
+  klassifikasjonssystem: Klassifisering av arealressurser* (NIBIO Bok
+  5(5)). Norsk institutt for bioøkonomi.
 - Moen, A. (1998). *Nasjonalatlas for Norge: Vegetasjon*. Statens
   kartverk.
 - Senf, C., & Seidl, R. (2021). Mapping the forest disturbance regimes of
@@ -193,9 +196,13 @@ To kjøringer etter hverandre gir identiske resultater.
   av polygonene i god tilstand kartlagt i 2023–2025, altså etter at den
   publiserte tabellen ble laget. Avviket skyldes derfor hovedsakelig nyere
   kartlegging, ikke metoden.
-- **AR5 og AR50 skiller ikke ut sumpskog.** NiN skiller V2 myr- og
-  sumpskogsmark fra skog, men AR5 og AR50 har bare skog og myr. Tresatt
-  våtmark kan derfor havne i skogreferansen, eller utenfor populasjonen.
+- **Tresatt myr er med i populasjonen.** I AR5 klassifiseres areal som
+  holder kravene til både skog og myr, som myr, med opplysning om treslag
+  (Ahlstrøm et al., 2019). Uttrekket som er brukt her, mangler treslag, så
+  tresatt myr kan ikke skilles fra åpen myr og sammenlignes med åpen
+  våtmark. Skog på torv som ikke lenger har preg av myr, er klassifisert
+  som skog og kan inngå i skogreferansen. AR5 har ingen egen klasse for
+  sumpskog.
 - **Strata uten referanse for god tilstand får ingen verdi.**
   Referansetabellen har verdier for 21 av 25 strata (region ×
   bioklimatisk sone). Utvalgsceller i de fire andre utelates.
