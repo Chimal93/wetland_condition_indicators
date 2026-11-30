@@ -57,9 +57,11 @@ NiN-naturtype. Indikatoren bruker våtmarksflatene (NiN-hovedtype V1–V8).
 | `VAAT-FUNI-01` | Vegetasjonsindikator for nitrogen | ensidig (bare anrikning), grense = 0,95-kvantilen |
 
 Inndelingen i fire indikatorer følger NINAs tilsvarende indikatorer på
-ecRxiv (NO_FULI_002, NO_FUMO_004, NO_FUNI_002/004). pH har ingen
-tilsvarende NINA-indikator, men er tatt med fordi den er valgt for
-våtmark. Skaleringsfunksjonen gjengir `ec_normalise()` fra gjeldende
+ecRxiv (NO_FULI_002, NO_FUMO_004, NO_FUNI_002/004). NINA publiserte
+30. november 2026 også en indikator for pH, for åpent lavland
+([NO_FUPH_001](https://github.com/NINAnor/ecRxiv/tree/main/indicators/NO_FUXX_00X); Jaroszynska og Töpper, 2026). Den er ensidig
+(bare forsuring). Vår pH-indikator gjelder våtmark og er tosidig, siden
+våtmark kan avvike både mot surere og mot mer basiske forhold. Skaleringsfunksjonen gjengir `ec_normalise()` fra gjeldende
 versjon av eaTools. Versjonen som er låst i dette repoet (nødvendig for
 `VAAT-GJEN-01` og `VAAT-GJEN-02`) har en feil i synkende retning som NINA rettet i mai
 2026 (eaTools-commit `ca7bc797`).

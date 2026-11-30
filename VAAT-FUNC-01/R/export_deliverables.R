@@ -280,7 +280,7 @@ factor_meta <- list(
   pH = list(id = "VAAT-FUPH-01", public = "Vegetasjonsindikator for pH",
                technical = "Soil reaction (pH) impact on wetland vegetation - community-weighted mean of Tyler et al. (2021) soil-reaction values, scaled two-sided against the reference distribution of the plot's NiN main type",
                ect = "A2 - Chemical State Characteristics", sided = "two-sided",
-               lims = "0.025 / 0.975 quantiles", nina = "none - NINA has no pH indicator; included because it was selected for wetland"),
+               lims = "0.025 / 0.975 quantiles", nina = "NO_FUPH_001, open lowland, published 30 Nov 2026: one-sided, acidification only; ours is two-sided, since a wetland can deviate towards both more acidic and more alkaline conditions"),
   Nitrogen = list(id = "VAAT-FUNI-01", public = "Vegetasjonsindikator for nitrogen",
                technical = "Nitrogen impact on wetland vegetation - community-weighted mean of Tyler et al. (2021) nitrogen values, scaled one-sided (enrichment only) against the reference distribution of the plot's NiN main type",
                ect = "A2 - Chemical State Characteristics", sided = "one-sided (only higher nitrogen counts as deviation)",

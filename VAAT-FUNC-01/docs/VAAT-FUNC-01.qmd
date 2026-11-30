@@ -217,7 +217,7 @@ Species without a match in Tyler et al. (2021) do not contribute to the CWM. `r 
 ## 3. Indicator properties
 
 ### 3.1 Ecosystem Condition Typology Class (ECT)
-Light and moisture are assigned to A1 (physical state), pH and nitrogen to A2 (chemical state). NINA uses the same classes for its light, moisture and nitrogen indicators.
+Light and moisture are assigned to A1 (physical state), pH and nitrogen to A2 (chemical state). NINA uses the same classes for its light, moisture, nitrogen and pH indicators. NINA's pH indicator ([NO_FUPH_001](https://github.com/NINAnor/ecRxiv/tree/main/indicators/NO_FUXX_00X); Jaroszynska & Töpper, 2026), published on 30 November 2026, covers open lowland and is one-sided (acidification only); ours covers wetland and is two-sided, since a wetland can deviate towards both more acidic and more alkaline conditions.
 
 ### 3.2 Ecosystem condition characteristic
 Abiotic factors, expressed through the species composition.
@@ -291,6 +291,8 @@ The reported uncertainties are inferential and refer to the estimated mean. `sd`
 ## 6. References
 
 Halvorsen, R., Skarpaas, O., Bryn, A., Bratli, H., Erikstad, L., Simensen, T., & Lieungh, E. (2020). Towards a systematics of ecodiversity: The EcoSyst framework. *Global Ecology and Biogeography, 29*(11), 1887–1906. <https://doi.org/10.1111/geb.13164> (the framework behind NiN and its generalised species lists)
+
+Jaroszynska, F., & Töpper, J. (2026). *Vegetation indicator for pH* (Indicator ID NO_FUPH_001; Version 0.1.0) [Ecosystem condition indicator documentation]. ecRxiv, Norwegian Institute for Nature Research. <https://github.com/NINAnor/ecRxiv/tree/main/indicators/NO_FUXX_00X>
 
 Nybø, S., & Evju, M. (Eds.). (2017). *Fagsystem for fastsetting av god økologisk tilstand: Forslag fra et ekspertråd*. Ekspertrådet for økologisk tilstand.
 
