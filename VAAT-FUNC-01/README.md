@@ -230,6 +230,6 @@ Testkartet havner i `outputs/results/` og er gitignored.
 
 ## 7. Lisens / Rettigheter
 
-Se [**LICENSE**-filen](LICENSE.md). Nedlastede data er underlagt
+Se [**LICENSE**-filen](../LICENSE) (GPL-3.0). Nedlastede data er underlagt
 lisensene til kildene. Tyler et al. sitt tilleggsmateriale deles ikke i
 repoet.

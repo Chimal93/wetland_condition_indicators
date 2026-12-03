@@ -269,5 +269,5 @@ regionen tar sekunder i myrmodell-varianten.
 
 ## 7. Lisens / Rettigheter
 
-Se [**LICENSE**-filen](LICENSE.md). AR5 og geometri avledet av AR5 deles
+Se [**LICENSE**-filen](../LICENSE) (GPL-3.0). AR5 og geometri avledet av AR5 deles
 ikke. Nedlastede data er underlagt lisensene til kildene.

@@ -297,9 +297,25 @@ nye høydeprediksjoner for `VAAT-GJEN-02`), står i
 
 ## 7. Lisens / Rettigheter
 
-Se [**LICENSE**-filen](LICENSE.md) for mer informasjon. Koden og
-resultatene er lisensiert under CC BY 4.0, samme lisens som
-`NINAnor/ecosystemCondition`, som metodikken bygger på. Data som hentes av
-skriptene er underlagt lisensene til de opprinnelige kildene.
+Copyright (C) 2026 Sállir Natur AS
 
-Copyright (c) 2026 Sállir Natur AS
+Koden, dokumentasjonen og resultatene i repoet er lisensiert under GNU
+General Public License versjon 3 (GPL-3.0). Se
+[**LICENSE**-filen](LICENSE) for hele lisensteksten. Innholdet kan brukes,
+endres og videredistribueres på vilkårene i lisensen. Det leveres uten
+noen form for garanti.
+
+GPL-3.0 er valgt fordi deler av koden og strukturen i Quarto-dokumentene
+er tilpasset fra NINAs ecRxiv, som er lisensiert under GPL-3.0.
+
+**Tredjepartsmateriale**
+
+| Kilde | Lisens | Brukt til |
+|---|---|---|
+| [NINAnor/ecRxiv](https://github.com/NINAnor/ecRxiv) | GPL-3.0 | Deler av koden for `VAAT-FUNC-01`, `VAAT-GJEN-01`, `VAAT-GJEN-02`, `VAAT-NDVI-01` og `VAAT-CONN-01`, og malen som Quarto-dokumentene følger |
+| [NINAnor/ecosystemCondition](https://github.com/NINAnor/ecosystemCondition) | CC BY 4.0 | Regioner og kystlinje, og arbeidsflyten for NDVI i `VAAT-NDVI-01` |
+| [NINAnor/eaTools](https://github.com/NINAnor/eaTools) | MIT (Copyright (c) 2022 eaTools authors) | Skaleringsfunksjonen `ec_normalise()`, gjengitt i `VAAT-FUNC-01` |
+
+Data som hentes av skriptene, er underlagt lisensene til de opprinnelige
+kildene og omfattes ikke av lisensen for repoet. Indikatorene er ikke
+offisielle NINA-produkter.

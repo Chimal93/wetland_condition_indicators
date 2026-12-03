@@ -188,5 +188,5 @@ for byte likt den opprinnelige kjøringen.
 
 ## 7. Lisens / Rettigheter
 
-Se [**LICENSE**-filen](LICENSE.md). Nedlastede data er underlagt
+Se [**LICENSE**-filen](../LICENSE) (GPL-3.0). Nedlastede data er underlagt
 lisensene til kildene.

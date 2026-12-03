@@ -229,7 +229,7 @@ repoet, lager leveransene og indikatordokumentet. Innstillinger
 
 ## 7. Lisens / Rettigheter
 
-Se [**LICENSE**-filen](LICENSE.md). Bildene og tilgangsinformasjonen er
+Se [**LICENSE**-filen](../LICENSE) (GPL-3.0). Bildene og tilgangsinformasjonen er
 ikke en del av repoet og kan ikke deles. CHMv2 er underlagt DINOv3-lisensen
 og lastes ned fra Hugging Face (CHMv1 i versjon 000.003: Apache-2.0).
 Nedlastede data er underlagt lisensene til kildene.
